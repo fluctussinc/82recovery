@@ -6,6 +6,8 @@
 - A working cable
   
 ## Flash all three!
+
+- [Download](https://github.com/fluctussinc/82recovery/releases/tag/by-notkerd)
 - boot.img
 - dtbo.img
 - vendor_boot.img
